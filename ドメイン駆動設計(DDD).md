@@ -78,4 +78,4 @@
 - 実態であるViewを利用するときはDIコンテナを使用。
 
 #### 参考(これ見ながら読んで)
-[大規模Unityゲーム開発の設計事例 〜ドメイン駆動設計とDIコンテナを導入した一年を振り返る〜](https://speakerdeck.com/sgeengineer/cedec2021-ddd?slide=46)
+[大規模Unityゲーム開発の設計事例 〜ドメイン駆動設計とDIコンテナを導入した一年を振り返る〜](https://speakerdeck.com/sgeengineer/cedec2021-ddd?slide=14)
