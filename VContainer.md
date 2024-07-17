@@ -60,16 +60,16 @@ namespace MyGame
     }
 }
 ```
-このようにコンストラクタでできます。しかし、MonoBehaviourを継承しているクラスはコンストラクタを使うことができないため、コンストラクタの前に`[Inject]`と書いてください。
+このようにコンストラクタでできます。
+
+しかし、MonoBehaviourを継承しているクラスはコンストラクタを使うことができないため、Method Injectionを使用してください。
 ```csharp
-    [Inject]
-    public ClassA(
-        IServiceA serviceA,
-        IServiceB serviceB,
-        SomeUnityComponent component)
-    {
-        // ...
-    }
+float speed;
+[Inject]
+public void Construct(GameSettings settings)
+{
+    speed = settings.speed;
+}
 ```
 
 # DIコンテナのメリット
