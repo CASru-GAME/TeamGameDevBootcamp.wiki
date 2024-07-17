@@ -6,6 +6,38 @@
 - 事前に使いたいものをコンテナに登録しておく。
 - アノーテーションで指定する。`[inject]`
 
+## 具体的な使い方
+
+参照したいクラスを`refClass`とする
+```csharp
+namespace MyGame
+{
+    public class refClass
+    {
+        public void Hello()
+        {
+            UnityEngine.Debug.Log("Hello world");
+        }
+    }
+}
+```
+まず、`GameLifetimeScope.cs`などの「LifetimeScope」で名前が終わるスクリプトを作成する。
+```csharp
+using VContainer;
+using VContainer.Unity;
+
+namespace MyGame
+{
+    public class GameLifetimeScope : LifetimeScope
+    {
+        protected override void Configure(IContainerBuilder builder)
+        {
+             builder.Register<refClass>(Lifetime.Singleton);
+        }
+    }
+}
+```
+
 # DIコンテナのメリット
 - 実装(instance)に依存せず、抽象(interface)にのみ依存しているため実装の差し替えが行える。
 - あるクラスの機能を使うにはの宣言が必要であり、依存関係がわかりやすい。
