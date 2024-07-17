@@ -6,4 +6,5 @@
 - 使用したいUnityのライブラリ
 - [デザインパターン一覧](https://zenn.dev/twugo/books/21cb3a6515e7b8/viewer/9d5b53)
 - [参考資料まとめ](https://github.com/Elise3993/TeamGameDevBootcamp/wiki/%E5%8F%82%E8%80%83%E8%B3%87%E6%96%99)
+- [VContainerの概略と使用法](https://github.com/Elise3993/TeamGameDevBootcamp/wiki/VContainer)
 
