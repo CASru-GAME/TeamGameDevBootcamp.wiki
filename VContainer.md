@@ -60,7 +60,17 @@ namespace MyGame
     }
 }
 ```
-このようにコンストラクタでできる
+このようにコンストラクタでできます。しかし、MonoBehaviourを継承しているクラスはコンストラクタを使うことができないため、コンストラクタの前に`[Inject]`と書いてください。
+```csharp
+    [Inject]
+    public ClassA(
+        IServiceA serviceA,
+        IServiceB serviceB,
+        SomeUnityComponent component)
+    {
+        // ...
+    }
+```
 
 # DIコンテナのメリット
 - 実装(instance)に依存せず、抽象(interface)にのみ依存しているため実装の差し替えが行える。
