@@ -8,11 +8,11 @@
 
 ## 具体的な使い方
 
-参照したいクラスを`refClass`とする
+参照したいクラスを`RefClass`とする
 ```csharp
 namespace MyGame
 {
-    public class refClass
+    public class RefClass
     {
         public void Hello()
         {
@@ -32,11 +32,32 @@ namespace MyGame
     {
         protected override void Configure(IContainerBuilder builder)
         {
-             builder.Register<refClass>(Lifetime.Singleton);
+             builder.Register<RefClass>(Lifetime.Singleton);
         }
     }
 }
 ```
+この`GameLifetimeScope.cs`をオブジェクトにアタッチすればOK
+
+このrefClassを参照して使うには
+```csharp
+using VContainer;
+using VContainer.Unity;
+
+namespace MyGame
+{
+    public class GamePresenter
+    {
+        readonly RefClass refClass;
+
+        public GamePresenter(RefClass refClass)
+        {
+            this.refClass = refClass;
+        }
+    }
+}
+```
+このようにコンストラクタでできる
 
 # DIコンテナのメリット
 - 実装(instance)に依存せず、抽象(interface)にのみ依存しているため実装の差し替えが行える。
