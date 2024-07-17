@@ -8,6 +8,8 @@
 
 ## 具体的な使い方
 
+[wiki](https://vcontainer.hadashikick.jp/ja/getting-started/hello-world)を読もう!
+
 参照したいクラスを`RefClass`とする
 ```csharp
 namespace MyGame
