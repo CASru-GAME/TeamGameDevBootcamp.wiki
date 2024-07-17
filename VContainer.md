@@ -24,6 +24,7 @@ namespace MyGame
 }
 ```
 まず、`GameLifetimeScope.cs`などの「LifetimeScope」で名前が終わるスクリプトを作成する。
+このスクリプトが一つのDIコンテナを生成するらしい。
 ```csharp
 using VContainer;
 using VContainer.Unity;
