@@ -9,3 +9,7 @@
 <summary>Q.サブクラスの継承とインターフェースや抽象クラスの継承ってどう使い分ければいいの？（マーマイト）（未回答）</summary>
 
 </details>
+<details>
+<summary>Q.抽象クラスとインターフェースの具体的なプラクティスは？（dugite）（未回答）</summary>
+
+</details>
