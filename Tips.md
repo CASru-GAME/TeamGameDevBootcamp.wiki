@@ -5,9 +5,15 @@ manifest.jsonから追加する
 
 [Unitask導入](https://github.com/Elise3993/TeamGameDevBootcamp/pull/14) や [VContainer導入](https://github.com/Elise3993/TeamGameDevBootcamp/pull/8)参照
 
-## プロパティの省略形
+## プロパティの省略形と説明
 ```csharp
-private final int _maxHp;
+private readonly int _maxHp;
 public int maxHp { get { return _maxHp; }}
 // public int maxHp => _maxHp; これが上と一緒の意味になる
 ```
+`private readonly int _maxHp` は `private` なので他の外のクラスでは読めないし、`readonly` だから代入できない(けど、コンストラクタを通じては代入できる)
+だからコンストラクタで１回決めたら不変になる
+`public int maxHp { get {return _maxHp;} }` は外のクラスが `maxHp` を確認したいときのための変数
+`{ get {return _maxHp; }}` で外部で `maxHp` をとると`get` プロパティによって `_maxHp` が返される
+ちなみにプロパティに `set` はないので `maxHp` への代入は禁止される
+
