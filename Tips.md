@@ -13,7 +13,10 @@ public int maxHp { get { return _maxHp; }}
 ```
 `private readonly int _maxHp` は `private` なので他の外のクラスでは読めないし、`readonly` だから代入できない(けど、コンストラクタを通じては代入できる)
 だからコンストラクタで１回決めたら不変になる
+
 `public int maxHp { get {return _maxHp;} }` は外のクラスが `maxHp` を確認したいときのための変数
+
 `{ get {return _maxHp; }}` で外部で `maxHp` をとると`get` プロパティによって `_maxHp` が返される
+
 ちなみにプロパティに `set` はないので `maxHp` への代入は禁止される
 
