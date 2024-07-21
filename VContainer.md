@@ -68,6 +68,7 @@ classDiagram
         Hello()
     }
     class GameLifeTimeScope{
+        <<DI Container>>
         Configure()
     }
     class GamePresenter{
