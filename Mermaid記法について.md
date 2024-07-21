@@ -10,6 +10,8 @@ mermaidについて
 クラス図について
 - https://cacoo.com/ja/blog/how-to-write-class-diagram/
 
+![image](https://github.com/user-attachments/assets/77e6814d-55d8-4fe0-9965-339b9b18884b)
+
 例：
 
 ```mermaid
