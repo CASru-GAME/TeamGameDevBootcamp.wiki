@@ -8,3 +8,4 @@
 - [参考資料まとめ](https://github.com/Elise3993/TeamGameDevBootcamp/wiki/%E5%8F%82%E8%80%83%E8%B3%87%E6%96%99)
 - [VContainerの概略と使用法](https://github.com/Elise3993/TeamGameDevBootcamp/wiki/VContainer)
 - [テンプレの解説](https://github.com/Elise3993/TeamGameDevBootcamp/wiki/%E3%83%86%E3%83%B3%E3%83%97%E3%83%AC%E3%81%AE%E8%A7%A3%E8%AA%AC)
+- [クラスの設計図](https://github.com/CASru-GAME/TeamGameDevBootcamp/wiki/%E3%82%AF%E3%83%A9%E3%82%B9%E3%81%AE%E8%A8%AD%E8%A8%88%E5%9B%B3)
