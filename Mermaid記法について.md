@@ -10,6 +10,8 @@ mermaidについて
 クラス図について
 - https://cacoo.com/ja/blog/how-to-write-class-diagram/
 
+githubのwiki上で書くとき、折り畳みに複数のMermaid形式を入れると１つしか表示されないので(バグかも)注意してください。
+
 ![image](https://github.com/user-attachments/assets/89ac335e-1655-4660-b42c-2bd49b5e409e)
 ![image](https://github.com/user-attachments/assets/77e6814d-55d8-4fe0-9965-339b9b18884b)
 
