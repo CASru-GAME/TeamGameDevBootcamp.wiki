@@ -62,6 +62,23 @@ namespace MyGame
 ```
 このようにコンストラクタでできます。
 
+```mermaid
+classDiagram
+    class RefClass{
+        Hello()
+    }
+    class GameLifeTimeScope{
+        Configure()
+    }
+    class GamePresenter{
+        -RefClass refClass
+        +GamePresenter(RefClass refClass)
+    }
+
+    GameLifeTimeScope<..RefClass : Register
+    GamePresenter <.. GameLifeTimeScope : Inject
+```
+
 しかし、MonoBehaviourを継承しているクラスはコンストラクタを使うことができないため、Method Injectionを使用してください。
 ```csharp
 float speed;
