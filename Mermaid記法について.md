@@ -5,6 +5,7 @@ mermaid記法はクラス図やシーケンス図といった図を文章中に�
 mermaidについて
 - https://dev.classmethod.jp/articles/hotlimit-mermaid/
 - https://qiita.com/t_narita/items/2cc69fc1d481e4ee6b08
+
 クラス図について
 - https://cacoo.com/ja/blog/how-to-write-class-diagram/
 
