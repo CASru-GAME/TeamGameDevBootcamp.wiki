@@ -3,3 +3,28 @@ mermaid記法はクラス図やシーケンス図といった図を文章中に�
 参考
 - https://dev.classmethod.jp/articles/hotlimit-mermaid/
 - https://qiita.com/t_narita/items/2cc69fc1d481e4ee6b08
+
+
+```mermaid
+classDiagram
+    Animal <|-- Duck
+    Animal <|-- Fish
+    Animal <|-- Zebra
+    Animal : +int age
+    Animal : +String gender
+    Animal: +isMammal()
+    Animal: +mate()
+    class Duck{
+      +String beakColor
+      +swim()
+      +quack()
+    }
+    class Fish{
+      -int sizeInFeet
+      -canEat()
+    }
+    class Zebra{
+      +bool is_wild
+      +run()
+    }
+```
