@@ -11,7 +11,6 @@ mermaidについて
 - https://cacoo.com/ja/blog/how-to-write-class-diagram/
 
 ![image](https://github.com/user-attachments/assets/89ac335e-1655-4660-b42c-2bd49b5e409e)
-
 ![image](https://github.com/user-attachments/assets/77e6814d-55d8-4fe0-9965-339b9b18884b)
 
 例：
