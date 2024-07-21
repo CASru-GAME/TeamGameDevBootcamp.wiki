@@ -9,6 +9,7 @@
 - [VContainerの概略と使用法](https://github.com/Elise3993/TeamGameDevBootcamp/wiki/VContainer)
 - [テンプレの解説](https://github.com/Elise3993/TeamGameDevBootcamp/wiki/%E3%83%86%E3%83%B3%E3%83%97%E3%83%AC%E3%81%AE%E8%A7%A3%E8%AA%AC)
 
+```mermaid
 classDiagram
     Animal <|-- Duck
     Animal <|-- Fish
@@ -30,3 +31,4 @@ classDiagram
       +bool is_wild
       +run()
     }
+```
