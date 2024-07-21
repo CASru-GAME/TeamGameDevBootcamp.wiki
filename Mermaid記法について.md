@@ -10,6 +10,8 @@ mermaidについて
 クラス図について
 - https://cacoo.com/ja/blog/how-to-write-class-diagram/
 
+例：
+
 ```mermaid
 classDiagram
     Animal <|-- Duck
