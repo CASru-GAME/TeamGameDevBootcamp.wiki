@@ -1,4 +1,3 @@
-## 一覧
 ### 本プロジェクトの設計資料・開発ルール等について
 - [ゲームの仕様](https://github.com/CASru-GAME/TeamGameDevBootcamp/wiki/%E3%82%B2%E3%83%BC%E3%83%A0%E3%81%AE%E4%BB%95%E6%A7%98)
 - [クラスの設計図](https://github.com/CASru-GAME/TeamGameDevBootcamp/wiki/%E3%82%AF%E3%83%A9%E3%82%B9%E3%81%AE%E8%A8%AD%E8%A8%88%E5%9B%B3)
