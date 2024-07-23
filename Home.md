@@ -26,4 +26,5 @@
 - [Tips](https://github.com/CASru-GAME/TeamGameDevBootcamp/wiki/Tips)
 - [参考資料](https://github.com/CASru-GAME/TeamGameDevBootcamp/wiki/%E5%8F%82%E8%80%83%E8%B3%87%E6%96%99)
 - [wikiでMermaidを使って図を書く方法](https://github.com/CASru-GAME/TeamGameDevBootcamp/wiki/Mermaid%E8%A8%98%E6%B3%95%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6)
+- [レビューするときの略語一覧](https://github.com/CASru-GAME/TeamGameDevBootcamp/wiki/%E3%83%AC%E3%83%93%E3%83%A5%E3%83%BC%E3%81%99%E3%82%8B%E3%81%A8%E3%81%8D%E3%81%AE%E7%95%A5%E8%AA%9E%E4%B8%80%E8%A6%A7)
 
