@@ -27,3 +27,4 @@ public int maxHp { get { return _maxHp; }}
 
 - https://docs.github.com/ja/pull-requests/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/about-comparing-branches-in-pull-requests
 - https://docs.github.com/ja/pull-requests/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/creating-a-pull-request#changing-the-branch-range-and-destination-repository
+- https://qiita.com/m-yamazaki/items/e57e357116e95ae370dc
