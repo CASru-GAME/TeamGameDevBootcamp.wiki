@@ -14,7 +14,7 @@
 - [値オブジェクトの作り方](https://github.com/CASru-GAME/TeamGameDevBootcamp/wiki/%E5%80%A4%E3%82%AA%E3%83%96%E3%82%B8%E3%82%A7%E3%82%AF%E3%83%88%E3%81%AE%E4%BD%9C%E3%82%8A%E6%96%B9)
 
 ### 使用するUnityライブラリについて
-- [DIコンテナ](https://github.com/CASru-GAME/TeamGameDevBootcamp/wiki/VContainer)
+- [DIコンテナ](https://github.com/CASru-GAME/TeamGameDevBootcamp/wiki/DI%E3%82%B3%E3%83%B3%E3%83%86%E3%83%8A)
 - [テンプレの解説](https://github.com/CASru-GAME/TeamGameDevBootcamp/wiki/%E3%83%86%E3%83%B3%E3%83%97%E3%83%AC%E3%81%AE%E8%A7%A3%E8%AA%AC)
 
 ### GitHub等の外部ツールについて
