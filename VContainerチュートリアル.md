@@ -58,8 +58,6 @@ public class ServiceLifetimeScope : LifetimeScope
 }
 ```
 
-このクラスをオブジェクトにアタッチしておきましょう。そうしないと、構築できません。
-
 **2. DIコンテナをゲームオブジェクトにアタッチする。**
 
 文章通りです。
