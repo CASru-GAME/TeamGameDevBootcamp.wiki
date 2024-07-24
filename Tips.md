@@ -25,6 +25,6 @@ public int maxHp { get { return _maxHp; }}
 
 以下の文献を参照してください。
 
-https://qiita.com/m-yamazaki/items/e57e357116e95ae370dc
+- https://qiita.com/m-yamazaki/items/e57e357116e95ae370dc
 
-https://docs.github.com/ja/pull-requests/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/about-comparing-branches-in-pull-requests
+- https://docs.github.com/ja/pull-requests/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/about-comparing-branches-in-pull-requests
