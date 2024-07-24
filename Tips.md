@@ -20,3 +20,8 @@ public int maxHp { get { return _maxHp; }}
 
 ちなみにプロパティに `set` はないので `maxHp` への代入は禁止される
 
+##PRのdiffのみかた
+実際PRのdiffは何と何を比較しているかという点はみんな意識した方がいいと思うので調べました。
+以下の文献を参照してください。
+
+https://qiita.com/m-yamazaki/items/e57e357116e95ae370dc
