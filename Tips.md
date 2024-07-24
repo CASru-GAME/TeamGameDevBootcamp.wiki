@@ -23,6 +23,12 @@ public int maxHp { get { return _maxHp; }}
 ## PRのdiffの見方
 実際PRのdiffは何と何を比較しているかという点はみんな意識した方がいいと思うので調べました。
 
+__スリードット比較では、両方のブランチ (マージ ベース) の最新共通コミットとトピック ブランチの最新バージョンの差分が表示されます。__
+
+とのことで、githubではスリードット比較を行っているそうです。詳しくは、参考文献を参照してください。
+
+端的に言って、ブランチを切った後にベースブランチ(マージ先の予定のブランチ)に変更があった際はそれを作業しているブランチになるべく落としてからマージした方がいいようです。
+
 以下の文献を参照してください。
 
 - https://docs.github.com/ja/pull-requests/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/about-comparing-branches-in-pull-requests
