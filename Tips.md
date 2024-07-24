@@ -23,8 +23,8 @@ public int maxHp { get { return _maxHp; }}
 ## PRのdiffの見方
 実際PRのdiffは何と何を比較しているかという点はみんな意識した方がいいと思うので調べました。
 
-どうやら、ちょっと直感的とは言い難い差分が表示されているみたいです。
-
 以下の文献を参照してください。
 
 https://qiita.com/m-yamazaki/items/e57e357116e95ae370dc
+
+https://docs.github.com/ja/pull-requests/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/about-comparing-branches-in-pull-requests
