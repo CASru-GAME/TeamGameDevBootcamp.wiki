@@ -75,7 +75,7 @@ public class ServiceLifetimeScope : LifetimeScope
 ```
 `<HelloService>`は最初に作ったクラスの名前です。このように`Register`メソッドを使うことで登録できます。
 
-4. 作られたDIコンテナは他のクラスのコンストラクタを捜査し、自動的にオブジェクト/クラスを参照渡ししてくれる
+**4. 作られたDIコンテナは他のクラスのコンストラクタを捜査し、自動的にオブジェクト/クラスを参照渡ししてくれる**
 
 他のクラス `Presenter` で`Hello`クラスを参照したいとしましょう。その時は、コンストラクタを使うことでVContainerのDIコンテナが自動的に渡してくれます。これを **依存性注入(Dependency Injection, DI)** と呼びます。
 
