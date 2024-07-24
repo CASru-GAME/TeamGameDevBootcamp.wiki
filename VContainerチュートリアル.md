@@ -62,7 +62,7 @@ public class ServiceLifetimeScope : LifetimeScope
 
 文章通りです。
 
-**3.Containerで内蔵されている関数 `Configure` から DIコンテナに登録する。登録すれば自動的に参照関係が構築される**
+**3. VContainerで内蔵されている関数 `Configure` から DIコンテナに登録する。登録すれば自動的に参照関係が構築される**
 
 ```csharp
 public class ServiceLifetimeScope : LifetimeScope
