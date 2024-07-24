@@ -16,7 +16,7 @@
 ### 使用するUnityライブラリについて
 - [DIコンテナ](https://github.com/CASru-GAME/TeamGameDevBootcamp/wiki/DI%E3%82%B3%E3%83%B3%E3%83%86%E3%83%8A)
   - [VContainerチュートリアル](https://github.com/CASru-GAME/TeamGameDevBootcamp/wiki/VContainer%E3%83%81%E3%83%A5%E3%83%BC%E3%83%88%E3%83%AA%E3%82%A2%E3%83%AB)
-- [テンプレの解説(VContainerとUniRX)](https://github.com/CASru-GAME/TeamGameDevBootcamp/wiki/%E3%83%86%E3%83%B3%E3%83%97%E3%83%AC%E3%81%AE%E8%A7%A3%E8%AA%AC)
+- [テンプレの解説 (VContainerとUniRX)](https://github.com/CASru-GAME/TeamGameDevBootcamp/wiki/%E3%83%86%E3%83%B3%E3%83%97%E3%83%AC%E3%81%AE%E8%A7%A3%E8%AA%AC)
 
 ### GitHub等の外部ツールについて
 - [GitHubの使用法（ブランチ戦略、Projects、Issue等の利用ルール）](https://github.com/CASru-GAME/TeamGameDevBootcamp/wiki/GitHub%E3%81%AE%E4%BD%BF%E7%94%A8%E6%B3%95%EF%BC%88%E3%83%96%E3%83%A9%E3%83%B3%E3%83%81%E6%88%A6%E7%95%A5%E3%80%81Projects%E3%80%81Issue%E7%AD%89%E3%81%AE%E5%88%A9%E7%94%A8%E3%83%AB%E3%83%BC%E3%83%AB%EF%BC%89)
