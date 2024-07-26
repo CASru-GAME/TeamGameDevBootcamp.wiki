@@ -1,5 +1,5 @@
 
-[テンプレ](https://github.com/cashman694/CookieRunTCG/tree/main/Assets/App)の解説を書きたい、真似したい！
+[テンプレ](https://github.com/cashman694/CookieRunTCG/tree/main/Assets/App)で使っているUnityライブラリの解説を書きたい、真似したい！
 
 
 -----
