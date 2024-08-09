@@ -13,7 +13,6 @@ Unityに慣れている皆さんはボタンを同実装するかは知ってい
 ```csharp
 Button button;
 [SerializeField] GameObject obj1;
-[SerializeField] GameObject obj2;
 
 void Start()
 {
